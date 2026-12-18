@@ -3,7 +3,7 @@
 Big Data project: we collect the weather in Paris every 15 minutes and predict if it will be **cloudy** or **windy in the next hour**.
 
 ## Team
-- Grace Diagoné, Sannan, Haseeb
+- : Grace Diagoné,  Sannan Sarwar , Muhammad Haseeb , Ayesha Sohail
 
 
 ## Data
